@@ -91,7 +91,7 @@ walker passes it on as it is.
 
 ## Right-to-left text
 
-The walker sets `unicode-bidi: plaintext` on the body, so each
+The walker sets `unicode-bidi: plaintext` on the blocks, so each
 paragraph takes its direction from its first strong character, as
 XSL-FO processors derive it from the text. The `.fo` files of 07 and
 08 just hold the Arabic text and need no direction property. Arabic

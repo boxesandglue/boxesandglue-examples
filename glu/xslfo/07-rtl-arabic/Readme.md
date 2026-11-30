@@ -2,7 +2,7 @@
 
 Arabic blocks set in Amiri, which is registered with
 `fo:declarations/bg:font-face`. The walker sets
-`unicode-bidi: plaintext` on the body, so each paragraph takes its
+`unicode-bidi: plaintext` on the blocks, so each paragraph takes its
 direction from its first strong character, and the Arabic paragraphs
 run right to left. The `.fo` file needs no direction property. Arabic
 shaping (initial, medial, final and isolated forms) happens when the

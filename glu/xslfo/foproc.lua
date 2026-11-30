@@ -30,7 +30,7 @@
 -- etc.) are not unpacked. Multi-column, side-floats (start/end/inside/outside),
 -- retrieve-marker, page-number-citation are deferred.
 --
--- Note on RTL: the body gets `unicode-bidi: plaintext` (see below), so each
+-- Note on RTL: the blocks get `unicode-bidi: plaintext` (see below), so each
 -- paragraph takes its direction from its first strong character, as XSL-FO
 -- derives it from the text. The .fo files just need the Arabic UTF-8 in
 -- place; no direction property is mapped here. Hyphenation language IS
@@ -386,10 +386,12 @@ out[#out+1] = page_css(doc)
 out[#out+1] = font_face_css(doc)
 -- XSL-FO traditionally derives the base writing direction from the
 -- script of the content itself (htmlbag's pre-2026-05-20 default).
--- CSS Writing Modes 3 §2.4 expresses that as `unicode-bidi: plaintext`
+-- CSS Writing Modes 3 §2.2 expresses that as `unicode-bidi: plaintext`
 -- — opt in here so existing Arabic/Hebrew FO docs keep their RTL
--- layout without needing an explicit `direction:` attribute.
-out[#out+1] = "body { font-family: serif; font-size: 11pt; line-height: 1.4; unicode-bidi: plaintext; }"
+-- layout without needing an explicit `direction:` attribute. The
+-- property is not inherited, so it goes on the blocks the walker writes.
+out[#out+1] = "body { font-family: serif; font-size: 11pt; line-height: 1.4; }"
+out[#out+1] = "p, div, h1, h2, h3, h4, h5, h6 { unicode-bidi: plaintext; }"
 out[#out+1] = "</style></head><body>"
 
 -- Walk all top-level children of the body flow.
