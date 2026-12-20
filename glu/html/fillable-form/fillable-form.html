@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Workshop registration</title>
+<meta name="pdf-format" content="PDF/UA">
+<style>
+@page { size: a5; margin: 16mm 15mm }
+body { font-family: sans-serif; font-size: 9.5pt; line-height: 1.35 }
+h1 { font-size: 20pt; margin: 0 0 2pt; color: #1f4e5f }
+h2 { font-size: 11pt; margin: 14pt 0 4pt; color: #1f4e5f }
+p { margin: 0 0 6pt }
+.intro { margin-bottom: 10pt }
+
+label { color: #444 }
+input, select, textarea { border: .5pt solid #7a9aa5; background-color: #f3f8fa; padding: 3pt 5pt; border-radius: 2pt }
+input[type=checkbox], input[type=radio] { padding: 0 }
+.wide { display: block; width: 100% }
+
+table { width: 100%; border-collapse: collapse }
+td { width: 50%; padding: 0 5pt 6pt 0; vertical-align: top }
+td + td { padding: 0 0 6pt 5pt }
+</style>
+</head>
+<body>
+<h1>Workshop registration</h1>
+<p class="intro">Fill in this page in a PDF viewer, save it and send it back. Or print it and use a pen.</p>
+
+<table>
+<tr>
+<td><label for="first">First name</label> <input class="wide" id="first" name="person.first" required></td>
+<td><label for="last">Last name</label> <input class="wide" id="last" name="person.last" required></td>
+</tr>
+<tr>
+<td><label for="mail">E-mail</label> <input class="wide" id="mail" type="email" name="person.mail"></td>
+<td><label for="country">Country</label>
+<select class="wide" id="country" name="person.country">
+<option value="">Please choose</option>
+<option value="at">Austria</option>
+<option value="de" selected>Germany</option>
+<option value="ch">Switzerland</option>
+</select></td>
+</tr>
+</table>
+
+<fieldset>
+<legend><h2>Ticket</h2></legend>
+<p><label><input type="radio" name="ticket" value="full" checked> Both days</label></p>
+<p><label><input type="radio" name="ticket" value="day1"> Friday only</label></p>
+<p><label><input type="radio" name="ticket" value="day2"> Saturday only</label></p>
+</fieldset>
+
+<h2>Lunch</h2>
+<p><label><input type="checkbox" name="lunch" value="friday" checked> Friday</label></p>
+<p><label><input type="checkbox" name="lunch" value="saturday"> Saturday</label></p>
+
+<h2>Anything else?</h2>
+<p><textarea class="wide" name="note" rows="5" aria-label="Anything else?"></textarea></p>
+</body>
+</html>

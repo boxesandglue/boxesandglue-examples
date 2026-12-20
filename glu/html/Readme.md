@@ -28,6 +28,12 @@ Description | Preview
 [Numbered sections](numbered-sections): section numbers hanging in the left margin, as in rule books and legal texts, with the numbers written in the HTML | <a href="numbered-sections"><img src="numbered-sections/firstpage.png" width="200"></a>
 [Numbered sections with counters](numbered-sections-counters): the same layout with the numbers from `counter-reset`, `counter-increment` and `counters()` | <a href="numbered-sections-counters"><img src="numbered-sections-counters/firstpage.png" width="200"></a>
 
+## Forms
+
+Description | Preview
+--- | ---
+[Fillable form](fillable-form): a registration form whose `<input>`, `<select>` and `<textarea>` elements are fields of the PDF, styled with CSS and tagged for PDF/UA | <a href="fillable-form"><img src="fillable-form/firstpage.png" width="200"></a>
+
 ## Languages, fonts and math
 
 Description | Preview
@@ -73,6 +79,7 @@ Top and bottom floats (`float: top`, `float: bottom`), footnotes | `floats/`
 `@page` backgrounds and running elements in margin boxes | `page-background-letterhead`, `running-footer`
 CSS structural selectors, `<tfoot>` and its `TFoot` tag | `zebra-table`
 `::marker` (color, font, content) | `marker-pseudo`
+Form fields from `<input>`, `<select>` and `<textarea>` | `fillable-form`
 Hanging list markers, CSS counters | `numbered-sections`, `numbered-sections-counters`
 SVG transparency (`opacity`, `fill-opacity`, `stroke-opacity`, `stop-opacity`) | `transparency`
 Inline SVG and `<img>` with percentage width, also in table cells | `inline-svg-percentage`, `img-percentage`, `svg-in-table`

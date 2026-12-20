@@ -63,6 +63,7 @@ Example | Made with | Shows
 --- | --- | ---
 [DIN 5008 letter](glu/markdown/letter-din5008) | glu, Markdown | A German business letter with fixed fields for sender, recipient, date and fold marks ([how-to](https://boxesandglue.dev/glu/howto/letter-din5008/))
 [Letterhead](glu/html/page-background-letterhead) | glu, HTML | A PDF letterhead behind the text, different on the first page ([how-to](https://boxesandglue.dev/glu/howto/letterhead-background/))
+[Fillable form](glu/html/fillable-form) | glu, HTML | A registration form with text fields, check boxes, radio buttons and a menu to fill in in the PDF viewer, in PDF/UA
 [ZUGFeRD invoice](glu/markdown/zugferd-invoice) | glu, Markdown | An EN 16931 invoice as PDF/A-3 with the XML attached, set up by a companion Lua file ([how-to](https://boxesandglue.dev/glu/howto/zugferd-invoice/))
 [ZUGFeRD invoice](glu/lua_interface/zugferdinvoice) | glu, Lua | The same kind of invoice built entirely with the Lua API
 [ZUGFeRD invoice](bagme/formats/zugferd) | bagme | The invoice from a Go program with `WithZUGFeRD`
