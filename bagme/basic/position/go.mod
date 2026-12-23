@@ -3,8 +3,8 @@ module bagtest-position
 go 1.25.0
 
 require (
-	github.com/boxesandglue/bagme v0.0.31
-	github.com/boxesandglue/boxesandglue v0.2.112
+	github.com/boxesandglue/bagme v0.0.33
+	github.com/boxesandglue/boxesandglue v0.2.115
 )
 
 require (
@@ -13,7 +13,7 @@ require (
 	github.com/andybalholm/cascadia v1.3.4 // indirect
 	github.com/boxesandglue/baseline-pdf v1.1.39 // indirect
 	github.com/boxesandglue/gofpdi v1.0.26 // indirect
-	github.com/boxesandglue/htmlbag v0.0.114 // indirect
+	github.com/boxesandglue/htmlbag v0.0.117 // indirect
 	github.com/boxesandglue/svgreader v0.0.11 // indirect
 	github.com/boxesandglue/textshape v0.0.23 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
