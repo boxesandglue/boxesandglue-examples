@@ -15,6 +15,7 @@ Description | Preview
 [DIN 5008 letter](letter-din5008): a German business letter (DIN 5008 form B) with `position: absolute` fields for recipient, sender and fold marks beside the flowing body ([how-to](https://boxesandglue.dev/glu/howto/letter-din5008/)) | <a href="letter-din5008"><img src="letter-din5008/firstpage.png" width="200"></a>
 [ZUGFeRD invoice](zugferd-invoice): an EN 16931 / Factur-X invoice as PDF/A-3b with the XML attached; a companion Lua file reads the XML and sets up the PDF ([how-to](https://boxesandglue.dev/glu/howto/zugferd-invoice/)) | <a href="zugferd-invoice"><img src="zugferd-invoice/firstpage.png" width="200"></a>
 [Slides](slides): a 16:9 slide deck with a layout per slide and curves drawn with hobby | <a href="slides"><img src="slides/slides-preview.png" width="200"></a>
+[Reference card](refcard): a glu reference card in three columns, with a highlighter behind the headings that hobby draws over each line of text | <a href="refcard"><img src="refcard/firstpage.png" width="200"></a>
 
 ## Text, references and tables
 

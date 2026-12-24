@@ -1,0 +1,38 @@
+@page { size: a4 landscape; margin: 10mm 12mm; }
+
+body {
+    font-family: sans-serif;
+    font-size: 8.5pt;
+    line-height: 11.5pt;
+    column-count: 3;
+    column-gap: 9mm;
+    column-fill: balance;
+}
+
+/* The title spans the three columns; refcard.lua highlights it. */
+h1 {
+    column-span: all;
+    text-align: center;
+    font-size: 18pt;
+    line-height: 24pt;
+    margin: 0 0 7mm 0;
+}
+
+/* refcard.lua draws the highlighter behind every h2. */
+h2 {
+    text-align: center;
+    font-size: 10pt;
+    line-height: 14pt;
+    margin: 6.5mm 0 3mm 0;
+    page-break-after: avoid;
+}
+
+/* Level with the headings at the top of the other columns. */
+h1 + h2 { margin-top: 0; }
+
+/* The pipe tables have an empty header row. */
+table { width: 100%; border-collapse: collapse; break-inside: avoid; }
+thead { display: none; }
+td { padding: 0.6pt 0; vertical-align: top; border: none; }
+td:first-child { width: 44%; padding-right: 2mm; }
+code { font-size: 8pt; background-color: transparent; }
